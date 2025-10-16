@@ -34,6 +34,6 @@ router.delete("/:id", function (req, res) {
     res.send("Cancella ricetta" + req.params.id);
 });
 
-// Esporto i crud
+// Esporto i CRUD
 
 module.exports = router;

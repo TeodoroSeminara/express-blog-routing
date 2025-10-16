@@ -43,5 +43,3 @@ const recipe = [
         tags: ["Dolci", "Dolci al cioccolato", "Torte", "Ricette vegetariane", "Ricette al forno"],
     },
 ];
-
-module.exports = recipe;
